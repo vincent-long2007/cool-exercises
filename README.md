@@ -1,0 +1,2 @@
+# cool-exercises
+Study notes
